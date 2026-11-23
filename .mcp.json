@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/usr/bin/php8.4",
+                "/home/a_c_e_r/projects/my-laravel-app/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
